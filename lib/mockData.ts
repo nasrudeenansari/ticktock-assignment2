@@ -1,14 +1,14 @@
 import { Project, Timesheet, TimesheetEntry, User } from "@/types";
 
 export const mockUsers: User[] = [
-  { id: "u1", name: "John Doe", email: "john@example.com" },
-  { id: "u2", name: "Jane Smith", email: "jane@example.com" },
+  { id: "u1", name: "Nasrudeen Ansari", email: "nasrudeen@gmail.com" },
+  { id: "u2", name: "Admin Smith", email: "admin@gmail.com" },
 ];
 
 // Credentials for dummy login
 export const mockCredentials = [
-  { email: "john@example.com", password: "password123", userId: "u1" },
-  { email: "jane@example.com", password: "password123", userId: "u2" },
+  { email: "nasrudeen@gmail.com", password: "password123", userId: "u1" },
+  { email: "admin@gmail.com", password: "password123", userId: "u2" },
 ];
 
 export const mockProjects: Project[] = [
